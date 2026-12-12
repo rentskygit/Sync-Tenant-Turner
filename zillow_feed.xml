@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rentals>
+  <rental>
+    <id>recH3qhWXT0DfVaLC</id>
+    <listing_id>recH3qhWXT0DfVaLC</listing_id>
+    <status>active</status>
+    <property_type>apartment</property_type>
+    <building_name>,  </building_name>
+    <zip>00000</zip>
+    <country>US</country>
+    <bedrooms>0</bedrooms>
+    <bathrooms>0</bathrooms>
+    <square_feet>0</square_feet>
+    <price>0</price>
+    <deposit>0</deposit>
+    <lease_term>12</lease_term>
+    <photos>
+      <photo>https://via.placeholder.com/800x600?text=No+Image</photo>
+    </photos>
+    <laundry>none</laundry>
+    <parking>
+      <type>none</type>
+      <spots>0</spots>
+    </parking>
+    <pets_allowed>false</pets_allowed>
+    <cats_allowed>false</cats_allowed>
+    <dogs_allowed>false</dogs_allowed>
+    <contact>
+      <name>JCM Realty Group</name>
+      <email>info@jcmrealtygroup.com</email>
+      <phone>13055550000</phone>
+    </contact>
+    <agent>
+      <name>Vivian Serrano</name>
+      <email>Cmelo@jcmrealtygroup.com</email>
+      <phone>13055550000</phone>
+    </agent>
+  </rental>
+  <rental>
+    <id>recRmk54Ydz5eWa9U</id>
+    <listing_id>recRmk54Ydz5eWa9U</listing_id>
+    <status>active</status>
+    <property_type>apartment</property_type>
+    <building_name>143 Arlington Street, Chelsea MA</building_name>
+    <address>143 Arlington Street</address>
+    <unit>A</unit>
+    <city>Chelsea</city>
+    <state>MA</state>
+    <zip>02150</zip>
+    <country>US</country>
+    <bedrooms>0</bedrooms>
+    <bathrooms>1</bathrooms>
+    <square_feet>1000</square_feet>
+    <price>1700</price>
+    <deposit>1700</deposit>
+    <available_date>2026-10-01</available_date>
+    <lease_term>12</lease_term>
+    <title>Renovated</title>
+    <description>FULLY RENOVATED STUDIO APARTMENT | AVAILABLE 10/01/2026 🏡✨
+
+Brand new, fully renovated studio with ultra-modern finishes, ideally located steps from Chelsea&apos;s Silver Line.
+
+Lease Details &amp; Requirements:
+• Rent: $1,700/month
+• Security Deposit: $1,700
+• 1st Month Rent: $1,700
+• Last Month Rent: $1,700
+• No Broker Fee
+• No Commission
+• Proof of income required
+• Credit and background screening
+• No Pets
+• Smoke-free building
+
+Utilities:
+• Hot water included
+
+Tenant Responsible For:
+• Electricity
+• Heat
+
+Appliances Included:
+• Refrigerator
+• Freezer
+• Microwave
+• Stove/Oven
+• Stainless steel appliances
+
+Key Features:
+• Studio | 1 full bathroom
+• Vinyl flooring throughout
+• Granite countertops
+• Custom cabinetry
+• Custom closets
+• Central A/C
+• Oversized tile showers
+• Tall ceilings
+• Professionally managed building
+
+Additional Features:
+• Natural lighting
+• City views
+• Street parking
+• Eligible for City parking program
+
+Location Highlights:
+• Steps from Bellingham Square Station (Silver Line SL3), just blocks from Arlington Street, with direct access to Boston&apos;s Financial District, Waterfront, and Seaport
+• Minutes to Chelsea commuter rail station and Box District Station
+• Quick access to Downtown Boston, Logan International Airport, and the Medical District
+• Close to Bunker Hill Community College, Salem State University, and North Shore Community College
+• Walk to supermarkets, convenience stores, and everyday shopping and dining
+• Highly walkable, commuter-friendly neighborhood with excellent MBTA bus access
+
+Contact us for more information or to schedule a viewing 📞</description>
+    <photos>
+      <photo>https://v5.airtableusercontent.com/v3/u/60/60/1797062400000/ZD4XUaExFrPlSr2AGy5Ufg/dv5UrCLzO4zTZfjb0B251QslMBda9nK9czP0zcFiQIxlIiLrQEZQeGFrUXm-2QCwySdHbYMcMzi3Paw_nbBVswVmD6f9XnKZPrccp1Gj1T8KjMqnzfreqcqKmhIPpDWbE8_x2hTXc8NKCBPgglN1d4uGtRwSzNPu8CRhXCR6Wq4/HJaC_zd_jkLhFXiQcPdaJQ9QsrdRHM7hSHIfZ0tEXrM</photo>
+      <photo>https://v5.airtableusercontent.com/v3/u/60/60/1797062400000/odppllrJXRt0fr2_puKkRw/TgJxhGDjo-RrK6-By5IxRYSRgwQb9mIpV8GcoyUrLwRcWzkFqP0SuM8pXMZdU0a8D3T_h6unSN-kbKuuki9VHXrTvkQ0GQDoNPv6rjsqwGr2CATUVi_2oShSErTCD5FySNGlWsV8cqHkDuzsJO1dc_f4cebRZB-1b6ZgALYM8MZ_Bg5-Yxus7ELtsnJIM1lr/PpkWW9UsZCvtAFFH2bFzx6zH9mSEfUdJOYVo7lnw28M</photo>
+      <photo>https://v5.airtableusercontent.com/v3/u/60/60/1797062400000/HBKscydG9AnmEbGp7eBHYw/2iz9DKhCKvgO0q2y6-_ZbB3nxOAr2UyJOI3-nPAzygw70mofzyGsGtrrp4-Uii8BNBI0A2yksuJMBtxachRhsCxKb_sIo7cSGT6eohCxBi1Tz1GsGFIRQcL20uGMub8GBOaXvXEmkdv-FRGRJXWsM-VI8GV03bdXuEGPZo4rVzSSeKXOIE7dCLgYJZ2EXhTy/cYyJ3MtJfkvbkFFTh9SRSKBIWQerlt0b_lE7wT8rnWs</photo>
+      <photo>https://v5.airtableusercontent.com/v3/u/60/60/1797062400000/soPBOHKqLtWiivWGotNMbg/0hL_QtMGLxH8xT4wBWbc7rgb6cj7EEfTVhBttjXhvPS7z7R8Ni3ZEMAj1EnfrlUrs6aZZ5jFEbpQHmQj0ZwXbWdF5ZN2YA_gCSDM2VAMpE08DaevigOZ9ElRdurESRfhMb0CeLE6sxMW87fSKzQAjG30JQ5PLsBdkdbP9ejekP4O2N-dYDQgcAa7OYwN-4ye/aBlTNoLBM0gZoYc-MVQ1ecNqy1Q7nqh36RBVlhTHXag</photo>
+      <photo>https://v5.airtableusercontent.com/v3/u/60/60/1797062400000/eg38cSHNm7yKWIDLO_o-dQ/6h9VUTEXZz5eUXHkJ-9eHJsjvIGScdLrkNP5uq6ce8BG6axdaGtGPjkRivX4YDPlTQQs8tX8Hrvlbj3xCMF01ZRE-1IT9lOh5USTkdt94OyogYNn0fX4wr06IotyuBHn5rMCjHvNhVLv5kXnvGl7L0ac68cKicitj_Qwmey9oYk6OLKyfB9mtXnEnWs1_b8R/kj3VbfbsXkAlhNVFZysv5Rox13zvuxhwB5BG9hQJF5Q</photo>
+    </photos>
+    <amenities>
+      <amenity>refrigerator</amenity>
+      <amenity>range_oven</amenity>
+      <amenity>hardwood_floors</amenity>
+    </amenities>
+    <utilities_included>
+      <utility>trash</utility>
+      <utility>water</utility>
+      <utility>gas</utility>
+    </utilities_included>
+    <laundry>none</laundry>
+    <parking>
+      <type>none</type>
+      <spots>0</spots>
+    </parking>
+    <pets_allowed>false</pets_allowed>
+    <cats_allowed>false</cats_allowed>
+    <dogs_allowed>false</dogs_allowed>
+    <contact>
+      <name>JCM Realty Group</name>
+      <email>vserrano@jcmrealtygroup.com</email>
+      <phone>13055550000</phone>
+    </contact>
+    <agent>
+      <name>Vivian Serrano</name>
+      <email>Cmelo@jcmrealtygroup.com</email>
+      <phone>13055550000</phone>
+    </agent>
+  </rental>
+</rentals>
